@@ -64,7 +64,7 @@ SugarTrQ-Token, aşağıdaki **100+ GB temiz, etik, Türkçe metin** üzerinde e
 - ✅ LGS, TYT örnek soruları
 
 ### 🌐 Büyük Ölçekli Web Korpusları
-- ✅ [OSCAR-2201 (tr)](https://huggingface.co/datasets/oscar-corpus/OSCAR-2201) – 75 GB temiz Türkçe metin  
+- ✅ [OSCAR-2201 (tr)](https://huggingface.co/datasets/oscar-corpus/OSCAR-2201) – 75.1 GB, 6.4 milyar kelime  
   > _"Open Super-large Crawled Aggregated coRpus, Common Crawl verilerinden türetilmiştir. 151 dilde mevcuttur. Türkçe alt kümesi 6.4 milyar kelime içermektedir."_
 - ✅ [CulturaX (tr)](https://huggingface.co/datasets/culturax/culturax) – 50B+ token
 - ✅ [Wikipedia (tr)](https://dumps.wikimedia.org/trwiki/) – 20M+ makale
@@ -110,7 +110,7 @@ Bu model, **Türkçe’ye özel tokenizer’ın mümkün olduğunu** ve **büyü
 ```python
 from transformers import AutoTokenizer
 
-tokenizer = AutoTokenizer.from_pretrained("mustafasneu38/sugartrq-tokenizer-tr")
+tokenizer = AutoTokenizer.from_pretrained("MustafaSeker/sugartrq-tokenizer-tr")
 
 text = "öğrencilerimizdeki matematik problemini çözemedik çünkü üslü sayılarda hata yaptık"
 tokens = tokenizer.tokenize(text)
