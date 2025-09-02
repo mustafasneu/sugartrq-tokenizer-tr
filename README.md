@@ -45,7 +45,7 @@ Qwen3, Mistral, Llama3, DeepSeek gibi büyük modellere kolayca entegre edilebil
 
 | Metrik | Orijinal Qwen3 | SugarTrQ-Token | Kazanç |
 |-------|----------------|----------------|--------|
-| Ort. token/soru (LGS) | 132 | **86** | %35 azalma |
+| Ort. token/soru (...) | 132 | **86** | %35 azalma |
 | Inference süresi (A100) | 1.3 sn | **0.8 sn** | %38 hızlanma |
 | `"öğrencilerimizdeki"` → token sayısı | 7 | **5** | Anlamlı bölünme |
 | Hata tanıma (yazım) | Düşük | **Yüksek** | HT-Token ile |
