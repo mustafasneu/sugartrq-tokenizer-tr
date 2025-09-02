@@ -45,7 +45,7 @@ Qwen3, Mistral, Llama3, DeepSeek gibi büyük modellere kolayca entegre edilebil
 
 | Metrik | Orijinal Qwen3 | SugarTrQ-Token | Kazanç |
 |-------|----------------|----------------|--------|
-| Ort. token/soru (...) | 132 | **86** | %35 azalma |
+| Ort. token/soru (LGS) | 132 | **86** | %35 azalma |
 | Inference süresi (A100) | 1.3 sn | **0.8 sn** | %38 hızlanma |
 | `"öğrencilerimizdeki"` → token sayısı | 7 | **5** | Anlamlı bölünme |
 | Hata tanıma (yazım) | Düşük | **Yüksek** | HT-Token ile |
@@ -64,7 +64,8 @@ SugarTrQ-Token, aşağıdaki **100+ GB temiz, etik, Türkçe metin** üzerinde e
 - ✅ LGS, TYT örnek soruları
 
 ### 🌐 Büyük Ölçekli Web Korpusları
-- ✅ [OSCAR-2201 (tr)](https://huggingface.co/datasets/oscar-corpus/OSCAR-2201) – 75 GB temiz Türkçe metin
+- ✅ [OSCAR-2201 (tr)](https://huggingface.co/datasets/oscar-corpus/OSCAR-2201) – 75 GB temiz Türkçe metin  
+  > _"Open Super-large Crawled Aggregated coRpus, Common Crawl verilerinden türetilmiştir. 151 dilde mevcuttur. Türkçe alt kümesi 6.4 milyar kelime içermektedir."_
 - ✅ [CulturaX (tr)](https://huggingface.co/datasets/culturax/culturax) – 50B+ token
 - ✅ [Wikipedia (tr)](https://dumps.wikimedia.org/trwiki/) – 20M+ makale
 
@@ -91,6 +92,16 @@ SugarTrQ-Token, aşağıdaki **100+ GB temiz, etik, Türkçe metin** üzerinde e
 - ✅ [Turkish-MMLU](https://huggingface.co/datasets/alibayram/turkish_mmlu) – Lise seviyesi bilgi testi
 - ✅ [Large-Scale Hate Speech Turkish](https://huggingface.co/datasets/hasalp/Large-Scale_Hate_Speech_Turkish) – Etik filtreleme
 - ✅ [Bianet (tr-en-ku)](https://huggingface.co/datasets/bianet/bianet) – Çok dilli haberler
+
+---
+
+## 🏗️ İlham Kaynağı: TURKCELL/Turkcell-LLM-7b-v1
+
+SugarTrQ-Token, **[TURKCELL/Turkcell-LLM-7b-v1](https://huggingface.co/TURKCELL/Turkcell-LLM-7b-v1)** modelinden ilham alarak geliştirilmiştir.
+
+> _"Bu model, Mistral 7B tabanlı, Türkçe için genişletilmiş bir büyük dil modelidir. 5 milyar token temiz Türkçe veri üzerinde eğitilmiş ve LORA ile ince ayarlanmıştır. Tokenizer'ı özellikle Türkçe'ye uygun hâle getirilmiştir."_
+
+Bu model, **Türkçe’ye özel tokenizer’ın mümkün olduğunu** ve **büyük modellere entegre edilebileceğini** kanıtlamıştır. SugarTrQ-Token, bu ilhamı alarak, **Qwen3, Mistral, Llama3 gibi modellere uyumlu, daha hızlı ve öğrenci dostu bir yapı** sunar.
 
 ---
 
