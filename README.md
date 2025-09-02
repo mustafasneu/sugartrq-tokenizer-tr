@@ -61,7 +61,7 @@ SugarTrQ-Token, aşağıdaki **100+ GB temiz, etik, Türkçe metin** üzerinde e
 - ✅ Google Drive `__egitim` klasörü (PDF/DOCX/PPT)
 - ✅ MEB ders kitapları (6-12. sınıflar)
 - ✅ Maarif Vakfı proje tabanlı materyaller
-- ✅ LGS, TYT örnek soruları
+- ✅ LGS ve Ortaokul örnek soruları
 
 ### 🌐 Büyük Ölçekli Web Korpusları
 - ✅ [OSCAR-2201 (tr)](https://huggingface.co/datasets/oscar-corpus/OSCAR-2201) – 75.1 GB, 6.4 milyar kelime  
